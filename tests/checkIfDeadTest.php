@@ -10,6 +10,7 @@ class checkIfDeadTest extends \PHPUnit\Framework\TestCase {
 	 *
 	 * @param string $url URL
 	 * @param bool $expect Expected link status
+	 * @group network
 	 * @dataProvider provideIsLinkDead
 	 */
 	public function testIsLinkDead( $url, $expect ) {
@@ -96,6 +97,8 @@ class checkIfDeadTest extends \PHPUnit\Framework\TestCase {
 
 	/**
 	 * Test an array of dead links
+	 *
+	 * @group network
 	 */
 	public function testAreLinksDead() {
 		$obj = new CheckIfDead( 30, 60, false, true, false );
